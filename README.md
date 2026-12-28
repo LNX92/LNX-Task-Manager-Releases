@@ -16,6 +16,8 @@ Her sürümün notlarında dosyaların SHA-256 değerleri yazar. Uygulama, indir
 - Son 24 saatin geçmişi: hangi dakikada kim ne kadar kullandı
 - Başlangıç programları, hizmetler, bağlantılar
 - Silinemeyen dosyayı kimin tuttuğunu bulma
+- Bir programın açık tuttuğu dosyalar ve belleğindeki kitaplıklar
+- Disk sağlığı: NVMe diskte kalan ömür, toplam yazılan veri, çalışma süresi
 - İstenirse `Ctrl+Shift+Esc` ile Windows Görev Yöneticisi'nin yerine açılır
 
 ## Lisans
