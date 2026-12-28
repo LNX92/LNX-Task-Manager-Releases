@@ -12,12 +12,14 @@ Her sürümün notlarında dosyaların SHA-256 değerleri yazar. Uygulama, indir
 ## Öne çıkanlar
 
 - İşlemler gruplu, ağaç veya liste olarak: işlemci, bellek, disk, ağ ve ekran kartı yükü program başına
-- Sonlandırma, askıya alma, verimli mod, öncelik ve çekirdek seçimi; istenirse her açılışta uygulanan kural
+- Sonlandırma, askıya alma, verimli mod, öncelik, disk önceliği ve çekirdek seçimi; istenirse her açılışta uygulanan kural
 - Son 24 saatin ve son 30 günün geçmişi: ne zaman kim ne kadar kullandı
 - Bir programa işlemci ve bellek sınırı koyma
 - Başlangıç programları, hizmetler, bağlantılar
 - Silinemeyen dosyayı kimin tuttuğunu bulma
 - Bir programın açık tuttuğu dosyalar ve belleğindeki kitaplıklar
+- Donan programın neyi beklediği: iş parçacıkları, bekleme zinciri ve çağrı yığını
+- Betikler için komut satırı: `lnxtm.exe`, `--json` çıktısıyla
 - Disk sağlığı: NVMe diskte kalan ömür, toplam yazılan veri, çalışma süresi
 - İstenirse `Ctrl+Shift+Esc` ile Windows Görev Yöneticisi'nin yerine açılır
 
